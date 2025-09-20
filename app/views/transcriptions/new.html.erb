@@ -1,0 +1,16 @@
+<h1>Transcribe</h1>
+<div data-controller="transcribe">
+	<p data-transcribe-target="status">Idle</p>
+	<div>
+		<button data-action="click->transcribe#start">Start Listening</button>
+		<button data-action="click->transcribe#stop">Stop Listening</button>
+	</div>
+
+
+	<h3>Live transcription</h3>
+	<div data-transcribe-target="live">(live text appears here)</div>
+
+
+	<h3>Final transcription</h3>
+	<div data-transcribe-target="final"></div>
+</div>
