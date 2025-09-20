@@ -9,6 +9,11 @@ bundle install
 bin/rails db:prepare
 ```
 
+Versions:
+
+- Ruby: 3.3.4 (see `.ruby-version`)
+- Rails: ~> 8.0.2 (see `Gemfile`)
+
 Environment (optional but recommended):
 
 ```
